@@ -1,16 +1,37 @@
-# first_app
+# Dice Roller
 
-A new Flutter project.
+A simple Flutter dice roller app that generates a random dice face when the user taps the button.
+
+## Features
+
+- Roll a dice with a single button click
+- Randomly displays one of six dice faces
+- Clean and colorful gradient background
+- Built with Flutter and Dart
+
+## Screens Used in the Project
+
+- `main.dart` → app entry point
+- `gradient_container.dart` → gradient background layout
+- `dice_roller.dart` → dice rolling logic and UI
+- `styled_text.dart` → reusable styled text widget
+
+## How It Works
+
+The app starts with a default dice image.  
+When the user presses the **Roll Dice** button, a random number is generated and the corresponding dice image is displayed on the screen.
+
+## Technologies
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this project locally:
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone https://github.com/iremcimen/Dice-Roller.git
+cd Dice-Roller
+flutter pub get
+flutter run
